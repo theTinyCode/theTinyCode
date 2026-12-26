@@ -1,32 +1,34 @@
-<h1 align="center">Hi 👋, I'm theTinyCode</h1>
-<h3 align="center">Software Engineer | Full Stack Developer | Mobile Application Developer</h3>
+<p>
+  <a href="https://mawunya.dev">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=thetinycode&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F155426193%3Fu%3D6d79a80f424bc9b42afc74c7807e7c4bb01f41eb%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=thetinycode&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F155426193%3Fu%3D6d79a80f424bc9b42afc74c7807e7c4bb01f41eb%26v%3D4&amp;mode=light" alt="thetinycode — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
+</p>
 
-## 🧰 Languages and Tools
+<p>
+  <a href="https://mawunya.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=thetinycode&amp;skin=blueprint-cad&amp;k=site&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=thetinycode&amp;skin=blueprint-cad&amp;k=site&amp;i=0&amp;mode=light" alt="mawunya.dev" height="32"></picture></a>
+  <a href="https://github.com/thetinycode"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=thetinycode&amp;skin=blueprint-cad&amp;k=github&amp;i=1&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=thetinycode&amp;skin=blueprint-cad&amp;k=github&amp;i=1&amp;mode=light" alt="@thetinycode" height="32"></picture></a>
+  <a href="https://github.com/theTinyCode/Mawunya3"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=thetinycode&amp;skin=blueprint-cad&amp;k=flagship&amp;i=2&amp;r=Mawunya3&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=thetinycode&amp;skin=blueprint-cad&amp;k=flagship&amp;i=2&amp;r=Mawunya3&amp;mode=light" alt="Mawunya3" height="32"></picture></a>
+  <a href="https://github.com/thetinycode?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=thetinycode&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=thetinycode&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=light" alt="Repositories" height="32"></picture></a>
+</p>
 
-<div align="center">
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=thetinycode&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=thetinycode&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
 
-![Skills](https://skillicons.dev/icons?i=ts,java,react,nextjs,nodejs,postgres,git,github,vscode)
+<p>
+  <a href="https://github.com/theTinyCode/Mawunya3"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=thetinycode&amp;skin=blueprint-cad&amp;i=0&amp;r=Mawunya3&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=thetinycode&amp;skin=blueprint-cad&amp;i=0&amp;r=Mawunya3&amp;mode=light" alt="Mawunya3" width="49%"></picture></a>&nbsp;<a href="https://github.com/theTinyCode/theTinyCon"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=thetinycode&amp;skin=blueprint-cad&amp;i=1&amp;r=theTinyCon&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=thetinycode&amp;skin=blueprint-cad&amp;i=1&amp;r=theTinyCon&amp;mode=light" alt="theTinyCon" width="49%"></picture></a>
+</p>
 
-</div>
+<p>
+  <a href="https://github.com/theTinyCode/new-one"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=thetinycode&amp;skin=blueprint-cad&amp;i=2&amp;r=new-one&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=thetinycode&amp;skin=blueprint-cad&amp;i=2&amp;r=new-one&amp;mode=light" alt="new-one" width="49%"></picture></a>&nbsp;<a href="https://github.com/theTinyCode/sim-update"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=thetinycode&amp;skin=blueprint-cad&amp;i=3&amp;r=sim-update&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=thetinycode&amp;skin=blueprint-cad&amp;i=3&amp;r=sim-update&amp;mode=light" alt="sim-update" width="49%"></picture></a>
+</p>
 
-## 🤝 Connect with me
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=thetinycode&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=thetinycode&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
 
-<div align="center">
+<p>
+  <a href="https://github.com/thetinycode"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=thetinycode&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=thetinycode&amp;skin=blueprint-cad&amp;mode=light" alt="thetinycode's contribution space shooter" width="100%"></picture></a>
+</p>
 
-[![Website](https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://mawunya.dev) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prosper3mn@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/theTinyCode)
-
-</div>
-
-## 📊 Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=theTinyCode&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117)
-
-</div>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thetinycode/thetinycode/gitascii/profiles/default/dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thetinycode/thetinycode/gitascii/profiles/default/light.svg">
-  <img alt="GitAscii Profile" src="https://raw.githubusercontent.com/thetinycode/thetinycode/gitascii/profiles/default/dark.svg" width="100%">
-</picture>
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
